@@ -1,0 +1,14 @@
+{
+  "name": "wazer-user-spammer",
+  "version": "1.0.0",
+  "description": "Telegram User Bot Spammer - Kalıcı Oturum",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "telegram": "^2.22.0",
+    "node-cron": "^3.0.2"
+  }
+}
